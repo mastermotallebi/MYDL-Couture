@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F5F5"/>
+  <defs>
+    <linearGradient id="jacqCream" x1="160" y1="120" x2="440" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDFBF9"/>
+      <stop offset="55%" stop-color="#EFE4DA"/>
+      <stop offset="100%" stop-color="#DFCDBE"/>
+    </linearGradient>
+    <pattern id="floralMotif" x="0" y="0" width="44" height="44" patternUnits="userSpaceOnUse">
+      <circle cx="22" cy="22" r="4" fill="#FFFFFF" fill-opacity="0.45"/>
+      <circle cx="10" cy="10" r="2" fill="#C9A89B" fill-opacity="0.22"/>
+      <circle cx="34" cy="34" r="2" fill="#C9A89B" fill-opacity="0.22"/>
+    </pattern>
+  </defs>
+  <ellipse cx="300" cy="510" rx="152" ry="16" fill="#1F191C" fill-opacity="0.06"/>
+  <!-- Puff tailored sleeves -->
+  <path d="M194 146C150 156 122 216 112 372L168 386C174 300 186 244 210 218Z" fill="url(#jacqCream)" stroke="#BFA799" stroke-width="1.5"/>
+  <path d="M406 146C450 156 478 216 488 372L432 386C426 300 414 244 390 218Z" fill="url(#jacqCream)" stroke="#BFA799" stroke-width="1.5"/>
+  <!-- A-line couture coat bodice -->
+  <path d="M194 146L262 122L300 162L338 122L406 146L388 310L438 486C390 502 210 502 162 486L212 310L194 146Z" fill="url(#jacqCream)" stroke="#BFA799" stroke-width="1.6"/>
+  <path d="M194 146L262 122L300 162L338 122L406 146L388 310L438 486C390 502 210 502 162 486L212 310L194 146Z" fill="url(#floralMotif)"/>
+  <!-- Collar lapels -->
+  <path d="M262 122L236 178L300 226L300 162Z" fill="#FAF5F1" stroke="#BFA799" stroke-width="1.4"/>
+  <path d="M338 122L364 178L300 226L300 162Z" fill="#FAF5F1" stroke="#BFA799" stroke-width="1.4"/>
+  <!-- Front line & pearl buttons -->
+  <line x1="300" y1="226" x2="300" y2="496" stroke="#BFA799" stroke-width="1.3"/>
+  <g fill="#FFFDFC" stroke="#AE8E7D" stroke-width="1.2">
+    <circle cx="300" cy="258" r="6"/>
+    <circle cx="300" cy="306" r="6"/>
+    <circle cx="300" cy="354" r="6"/>
+  </g>
+  <!-- Waist sash -->
+  <rect x="208" y="294" width="184" height="16" rx="8" fill="#E3D1C4" stroke="#BFA799" stroke-width="1.2"/>
+</svg>

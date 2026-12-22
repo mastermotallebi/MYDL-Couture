@@ -1,0 +1,8 @@
+{
+  "name": "میدِل",
+  "description": "پیش‌نمایش فروشگاه اینترنتی میدِل—طراحی، تولید و فروش آنلاین پوشاک زنانه و دخترانه",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

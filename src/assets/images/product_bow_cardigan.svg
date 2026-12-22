@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F5F5"/>
+  <defs>
+    <linearGradient id="knitBody" x1="150" y1="140" x2="450" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EBD7DD"/>
+      <stop offset="60%" stop-color="#DEC0CA"/>
+      <stop offset="100%" stop-color="#CFAAB6"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="300" cy="494" rx="140" ry="15" fill="#1F191C" fill-opacity="0.06"/>
+  <!-- Left & right sleeves -->
+  <path d="M196 154L108 396C106 404 114 412 124 414L162 422L218 230Z" fill="url(#knitBody)" stroke="#B58A98" stroke-width="1.5"/>
+  <path d="M404 154L492 396C494 404 486 412 476 414L438 422L382 230Z" fill="url(#knitBody)" stroke="#B58A98" stroke-width="1.5"/>
+  <!-- Main knit bodice -->
+  <path d="M196 154C224 138 258 134 274 134L300 226L326 134C342 134 376 138 404 154L400 458C360 470 240 470 200 458L196 154Z" fill="url(#knitBody)" stroke="#B58A98" stroke-width="1.6"/>
+  <!-- Knit ribbing cuff & hem -->
+  <path d="M200 434C240 444 360 444 400 434" stroke="#B58A98" stroke-width="1.5"/>
+  <path d="M114 388L164 400" stroke="#B58A98" stroke-width="1.5"/>
+  <path d="M486 388L436 400" stroke="#B58A98" stroke-width="1.5"/>
+  <!-- V-neck center placket -->
+  <line x1="300" y1="226" x2="300" y2="462" stroke="#B58A98" stroke-width="1.6"/>
+  <!-- Velvet tie bows along front -->
+  <g fill="#9B4D67">
+    <circle cx="300" cy="248" r="4"/>
+    <path d="M296 248C280 236 266 244 272 254C278 262 290 256 296 248Z"/>
+    <path d="M304 248C320 236 334 244 328 254C322 262 310 256 304 248Z"/>
+    <path d="M297 252L284 282L292 278Z"/>
+    <path d="M303 252L316 282L308 278Z"/>
+
+    <circle cx="300" cy="316" r="4"/>
+    <path d="M296 316C280 304 266 312 272 322C278 330 290 324 296 316Z"/>
+    <path d="M304 316C320 304 334 312 328 322C322 330 310 324 304 316Z"/>
+    <path d="M297 320L286 346L293 343Z"/>
+    <path d="M303 320L314 346L307 343Z"/>
+
+    <circle cx="300" cy="384" r="4"/>
+    <path d="M296 384C280 372 266 380 272 390C278 398 290 392 296 384Z"/>
+    <path d="M304 384C320 372 334 380 328 390C322 398 310 392 304 384Z"/>
+    <path d="M297 388L287 412L293 409Z"/>
+    <path d="M303 388L313 412L307 409Z"/>
+  </g>
+</svg>

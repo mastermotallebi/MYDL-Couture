@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F5F5"/>
+  <defs>
+    <linearGradient id="bandVelvet" x1="160" y1="150" x2="440" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBF6F8"/>
+      <stop offset="50%" stop-color="#EDE0E4"/>
+      <stop offset="100%" stop-color="#DEC6CF"/>
+    </linearGradient>
+    <linearGradient id="bowSilk" x1="150" y1="120" x2="450" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDFD"/>
+      <stop offset="100%" stop-color="#E7CFD7"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="300" cy="466" rx="140" ry="15" fill="#1F191C" fill-opacity="0.06"/>
+  <!-- Padded velvet headband arch -->
+  <path d="M180 414C144 342 150 228 214 176C260 138 340 138 386 176C450 228 456 342 420 414C408 438 382 424 392 400C420 334 416 244 366 202C328 170 272 170 234 202C184 244 180 334 208 400C218 424 192 438 180 414Z" fill="url(#bandVelvet)" stroke="#BD95A3" stroke-width="1.6"/>
+  <!-- Delicate scattered pearls along headband -->
+  <g fill="#FFFFFF" stroke="#BFA0AC" stroke-width="1">
+    <circle cx="174" cy="316" r="5"/>
+    <circle cx="182" cy="264" r="5.5"/>
+    <circle cx="204" cy="218" r="6"/>
+    <circle cx="426" cy="316" r="5"/>
+    <circle cx="418" cy="264" r="5.5"/>
+    <circle cx="396" cy="218" r="6"/>
+  </g>
+  <!-- Sculptural silk top bow -->
+  <path d="M300 162C258 106 184 114 188 164C192 204 252 198 300 162Z" fill="url(#bowSilk)" stroke="#AE8090" stroke-width="1.6"/>
+  <path d="M300 162C342 106 416 114 412 164C408 204 348 198 300 162Z" fill="url(#bowSilk)" stroke="#AE8090" stroke-width="1.6"/>
+  <path d="M286 174L238 292L264 276L294 176Z" fill="#EFE0E5" stroke="#AE8090" stroke-width="1.3"/>
+  <path d="M314 174L362 292L336 276L306 176Z" fill="#EFE0E5" stroke="#AE8090" stroke-width="1.3"/>
+  <!-- Center pearl-encrusted knot -->
+  <rect x="284" y="144" width="32" height="36" rx="14" fill="#F9F1F4" stroke="#AE8090" stroke-width="1.5"/>
+  <circle cx="300" cy="154" r="4.5" fill="#FFFFFF" stroke="#BFA0AC" stroke-width="1"/>
+  <circle cx="300" cy="166" r="4.5" fill="#FFFFFF" stroke="#BFA0AC" stroke-width="1"/>
+</svg>

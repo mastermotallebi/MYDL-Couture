@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F5F5"/>
+  <defs>
+    <linearGradient id="corsetSilk" x1="190" y1="150" x2="410" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDFC"/>
+      <stop offset="55%" stop-color="#F6ECEF"/>
+      <stop offset="100%" stop-color="#EAD8DF"/>
+    </linearGradient>
+    <linearGradient id="strapTone" x1="200" y1="80" x2="400" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DFC4CE"/>
+      <stop offset="100%" stop-color="#C69FAE"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="300" cy="488" rx="118" ry="14" fill="#1F191C" fill-opacity="0.06"/>
+  <!-- Ribbon straps -->
+  <path d="M226 196C222 145 224 106 232 90" stroke="url(#strapTone)" stroke-width="11" stroke-linecap="round"/>
+  <path d="M374 196C378 145 376 106 368 90" stroke="url(#strapTone)" stroke-width="11" stroke-linecap="round"/>
+  <!-- Shoulder bows -->
+  <path d="M230 132C212 118 194 128 202 142C209 152 224 142 230 132Z" fill="#EFE0E5" stroke="#B48595" stroke-width="1.2"/>
+  <path d="M230 132C246 118 262 128 254 142C247 152 236 142 230 132Z" fill="#EFE0E5" stroke="#B48595" stroke-width="1.2"/>
+  <path d="M370 132C354 118 338 128 346 142C353 152 364 142 370 132Z" fill="#EFE0E5" stroke="#B48595" stroke-width="1.2"/>
+  <path d="M370 132C388 118 406 128 398 142C391 152 376 142 370 132Z" fill="#EFE0E5" stroke="#B48595" stroke-width="1.2"/>
+  <!-- Corset body -->
+  <path d="M196 202C222 184 268 186 300 218C332 186 378 184 404 202L388 424C358 446 326 462 300 468C274 462 242 446 212 424L196 202Z" fill="url(#corsetSilk)" stroke="#C69FAE" stroke-width="1.8"/>
+  <!-- Sweetheart bust seams & boning -->
+  <path d="M204 264C238 282 276 276 300 250C324 276 362 282 396 264" stroke="#CEABB7" stroke-width="1.5"/>
+  <path d="M244 202V440" stroke="#D7B8C3" stroke-width="1.3"/>
+  <path d="M300 218V468" stroke="#CEABB7" stroke-width="1.4"/>
+  <path d="M356 202V440" stroke="#D7B8C3" stroke-width="1.3"/>
+  <!-- Delicate pearl neckline trim -->
+  <g fill="#FFFFFF" stroke="#C8A5B2" stroke-width="0.9">
+    <circle cx="206" cy="197" r="4"/>
+    <circle cx="220" cy="191" r="4"/>
+    <circle cx="235" cy="188" r="4"/>
+    <circle cx="250" cy="190" r="4"/>
+    <circle cx="265" cy="195" r="4"/>
+    <circle cx="279" cy="202" r="4"/>
+    <circle cx="292" cy="211" r="4"/>
+    <circle cx="308" cy="211" r="4"/>
+    <circle cx="321" cy="202" r="4"/>
+    <circle cx="335" cy="195" r="4"/>
+    <circle cx="350" cy="190" r="4"/>
+    <circle cx="365" cy="188" r="4"/>
+    <circle cx="380" cy="191" r="4"/>
+    <circle cx="394" cy="197" r="4"/>
+  </g>
+  <!-- Center dainty ribbon bow -->
+  <circle cx="300" cy="228" r="4" fill="#9B4D67"/>
+  <path d="M296 228C284 218 274 226 278 234C282 240 292 234 296 228Z" fill="#DFBCC7" stroke="#9B4D67" stroke-width="1"/>
+  <path d="M304 228C316 218 326 226 322 234C318 240 308 234 304 228Z" fill="#DFBCC7" stroke="#9B4D67" stroke-width="1"/>
+</svg>

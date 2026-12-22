@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F5F5"/>
+  <defs>
+    <linearGradient id="skirtBase" x1="180" y1="130" x2="420" y2="510" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDFBFB"/>
+      <stop offset="55%" stop-color="#F1E1E6"/>
+      <stop offset="100%" stop-color="#E4CBD3"/>
+    </linearGradient>
+    <linearGradient id="satinBand" x1="210" y1="115" x2="390" y2="145" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C89AA8"/>
+      <stop offset="50%" stop-color="#DFBCC7"/>
+      <stop offset="100%" stop-color="#BA8897"/>
+    </linearGradient>
+  </defs>
+  <!-- Soft floor shadow -->
+  <ellipse cx="300" cy="516" rx="168" ry="18" fill="#1F191C" fill-opacity="0.06"/>
+  <!-- Outer tulle flare -->
+  <path d="M214 140C200 220 132 365 112 486C174 504 238 510 300 510C362 510 426 504 488 486C468 365 400 220 386 140H214Z" fill="url(#skirtBase)" stroke="#D4B7C1" stroke-width="1.5"/>
+  <!-- Delicate tulle pleats -->
+  <g stroke="#C69FAE" stroke-width="1.2" stroke-opacity="0.6">
+    <path d="M226 140C214 230 164 365 148 493"/>
+    <path d="M242 140C234 235 198 370 186 499"/>
+    <path d="M258 140C254 240 232 375 224 504"/>
+    <path d="M274 140C272 245 266 378 262 507"/>
+    <path d="M292 140C292 245 292 380 292 509"/>
+    <path d="M308 140C308 245 308 380 308 509"/>
+    <path d="M326 140C328 245 334 378 338 507"/>
+    <path d="M342 140C346 240 368 375 376 504"/>
+    <path d="M358 140C366 235 402 370 414 499"/>
+    <path d="M374 140C386 230 436 365 452 493"/>
+  </g>
+  <!-- Soft layered hem ruffle -->
+  <path d="M126 438C184 452 242 458 300 458C358 458 416 452 474 438" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.7" stroke-dasharray="4 6"/>
+  <!-- Satin waistband -->
+  <rect x="208" y="114" width="184" height="30" rx="8" fill="url(#satinBand)" stroke="#A87485" stroke-width="1.2"/>
+  <!-- Delicate bow on waistband -->
+  <path d="M300 129C284 111 258 112 260 128C262 142 284 140 300 129Z" fill="#EFE0E5" stroke="#A87485" stroke-width="1.2"/>
+  <path d="M300 129C316 111 342 112 340 128C338 142 316 140 300 129Z" fill="#EFE0E5" stroke="#A87485" stroke-width="1.2"/>
+  <path d="M294 134L276 178L289 172L298 136Z" fill="#DFBCC7" stroke="#A87485" stroke-width="1"/>
+  <path d="M306 134L324 178L311 172L302 136Z" fill="#DFBCC7" stroke="#A87485" stroke-width="1"/>
+  <circle cx="300" cy="129" r="5.5" fill="#FDFBFB" stroke="#A87485" stroke-width="1.2"/>
+</svg>
